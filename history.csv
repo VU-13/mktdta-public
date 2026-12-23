@@ -646,3 +646,20 @@ date,sector,label,eu_avg,eu_n,us_avg,us_n,bvb_manual,blended_raw,discount,final_
 2026-12-23,oil_gas,Oil & Gas,3.73,1,5.14,3,,4.01,0.25,3.0
 2026-12-23,energy,Energy,14.65,2,15.11,2,,14.74,0.25,11.1
 2026-12-23,defense,Defense,19.14,4,42.43,3,,23.79,0.25,17.8
+2026-12-23,saas,SaaS,19.13,2,22.78,3,,20.95,0.25,15.7
+2026-12-23,it_services,IT Services,11.06,5,17.41,2,,12.33,0.25,9.3
+2026-12-23,manufacturing,Manufacturing,11.82,4,8.91,1,,11.24,0.25,8.4
+2026-12-23,healthcare_services,Healthcare Services,12.7,1,15.41,4,,14.06,0.25,10.5
+2026-12-23,logistics,Logistics,10.09,4,9.02,1,,9.87,0.25,7.4
+2026-12-23,ecommerce,E-commerce,12.07,2,14.23,1,,12.5,0.25,9.4
+2026-12-23,telecom,Telecom,10.22,4,11.61,1,,10.5,0.25,7.9
+2026-12-23,b2b_services,B2B Services,14.99,3,9.56,2,,13.91,0.25,10.4
+2026-12-23,cosmetics_beauty,Cosmetics / Beauty,13.14,2,21.48,3,,14.81,0.25,11.1
+2026-12-23,food,Food,8.51,3,8.47,3,,8.5,0.25,6.4
+2026-12-23,fmcg,FMCG,15.72,2,11.96,3,,14.97,0.25,11.2
+2026-12-23,travel_services,Travel Services,10.09,2,21.91,3,,12.45,0.25,9.3
+2026-12-23,automotive,Automotive,6.04,2,15.01,3,,7.83,0.25,5.9
+2026-12-23,utilities,Utilities,13.54,2,11.74,4,,13.18,0.25,9.9
+2026-12-23,oil_gas,Oil & Gas,3.73,1,5.14,3,,4.01,0.25,3.0
+2026-12-23,energy,Energy,14.65,2,15.11,2,,14.74,0.25,11.1
+2026-12-23,defense,Defense,19.14,4,42.43,3,,23.79,0.25,17.8
